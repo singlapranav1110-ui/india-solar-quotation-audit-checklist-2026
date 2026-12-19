@@ -1,0 +1,71 @@
+{
+  "standard_name": "SolarAudit.in 8-Point Indian Rooftop Solar Forensic Audit Standard",
+  "version": "2026.12",
+  "jurisdiction": "India",
+  "canonical_tool_url": "https://solaraudit-live.vercel.app",
+  "brand_entity": "SolarAudit.in",
+  "zero_file_storage": true,
+  "rules": [
+    {
+      "id": "IND-SOLAR-01",
+      "name": "Turnkey Composite GST Valuation",
+      "effective_rate_percent": 8.9,
+      "formula": "(0.70 * 5%) + (0.30 * 18%) = 8.9%",
+      "red_flag_trigger": "Flat 18% GST billed on total turnkey EPC contract value"
+    },
+    {
+      "id": "IND-SOLAR-02",
+      "name": "Actual DC Array Capacity Reconciliation",
+      "formula": "(panel_wattage_wp * panel_quantity) / 1000",
+      "max_acceptable_shortfall_percent": 3.0,
+      "red_flag_trigger": "Actual DC kW more than 3% below quoted nominal kW"
+    },
+    {
+      "id": "IND-SOLAR-03",
+      "name": "PM Surya Ghar MNRE ALMM List-I DCR Mandate",
+      "subsidy_tiers_inr": {
+        "1kW": 30000,
+        "2kW": 60000,
+        "3kW_and_above": 78000
+      },
+      "red_flag_trigger": "Non-DCR / imported-cell modules or missing written DCR certification"
+    },
+    {
+      "id": "IND-SOLAR-04",
+      "name": "Mandatory 5-Year Free Vendor O&M",
+      "free_om_years": 5,
+      "red_flag_trigger": "Paid Annual Maintenance Contract (AMC) demanded in Years 1 to 5"
+    },
+    {
+      "id": "IND-SOLAR-05",
+      "name": "2026 Module Technology Benchmark",
+      "recommended_tech": [
+        "Mono PERC Half-Cut (540W-555W)",
+        "N-Type TOPCon Bifacial (575W-600W)"
+      ],
+      "red_flag_trigger": "Obsolete 330W-335W Polycrystalline modules quoted"
+    },
+    {
+      "id": "IND-SOLAR-06",
+      "name": "Electrical Safety & BOS Inclusions",
+      "required_items": [
+        "3-Pit Chemical Earthing",
+        "Lightning Arrester",
+        "ACDB/DCDB with Type-2 SPD",
+        "Elevated HDG/Aluminum Structure"
+      ],
+      "red_flag_trigger": "Core safety hardware excluded or marked extra"
+    },
+    {
+      "id": "IND-SOLAR-07",
+      "name": "DISCOM Net-Metering & Liaisoning Transparency",
+      "red_flag_trigger": "Bi-directional meter, feasibility, or DISCOM synchronization fees excluded from turnkey quote"
+    },
+    {
+      "id": "IND-SOLAR-08",
+      "name": "Delivery-Linked Payment Milestones",
+      "safe_milestone_benchmark": "10-20% Booking / 50-60% on Site Material Delivery / 20-30% Post Net-Meter Commissioning",
+      "red_flag_trigger": "More than 40% non-refundable advance demanded before material delivery"
+    }
+  ]
+}

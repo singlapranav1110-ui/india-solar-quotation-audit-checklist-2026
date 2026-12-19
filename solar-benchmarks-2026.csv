@@ -1,0 +1,7 @@
+system_size_kw,monthly_bill_inr_low,monthly_bill_inr_high,fair_turnkey_pre_subsidy_inr_low,fair_turnkey_pre_subsidy_inr_high,pm_surya_ghar_subsidy_inr,net_effective_cost_inr_low,net_effective_cost_inr_high,applicable_gst_percent,required_module_standard
+1,800,1200,64000,74000,30000,34000,44000,8.9,MNRE ALMM List-I DCR
+2,1500,2400,128000,148000,60000,68000,88000,8.9,MNRE ALMM List-I DCR
+3,2500,3600,165000,195000,78000,87000,117000,8.9,MNRE ALMM List-I DCR
+5,4000,6000,275000,325000,78000,197000,247000,8.9,MNRE ALMM List-I DCR
+8,6500,9500,384000,464000,78000,306000,386000,8.9,MNRE ALMM List-I DCR
+10,8500,12000,480000,580000,78000,402000,502000,8.9,MNRE ALMM List-I DCR
